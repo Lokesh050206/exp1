@@ -1,0 +1,6 @@
+#include<stdio.h>
+void main()
+{
+printf("wellcome to git hub");
+return 0;
+}
